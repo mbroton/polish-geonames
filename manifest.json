@@ -1,14 +1,14 @@
 {
   "schema_version": 2,
-  "version": "2026-12-07-f8c641c47001",
-  "content_hash": "f8c641c4700148a8234a9f5aa9d8451db2f6a06c8614768dabcd2e4f17e94a30",
-  "source_export": "2026-12-07",
-  "upstream_export": "2026-12-07",
-  "last_checked": "2026-12-07T17:29:12+00:00",
+  "version": "2026-12-08-12b1df5b9bb0",
+  "content_hash": "12b1df5b9bb0bc0499e3e3e6b9a1ca448b2f97cad225b468a0367ffaf1bf7e83",
+  "source_export": "2026-12-08",
+  "upstream_export": "2026-12-08",
+  "last_checked": "2026-12-08T17:07:12+00:00",
   "source_url": "https://opendata.geoportal.gov.pl/prng/PRNG_MIEJSCOWOSCI_GML.zip",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Data: GUGiK, Państwowy Rejestr Nazw Geograficznych (PRNG), CC BY 4.0. Converted by Polish geonames.",
-  "count": 124222,
+  "count": 124216,
   "fields": [
     "id",
     "name",
@@ -64,12 +64,12 @@
     "kolonia kolonii": 32,
     "kolonia osady": 20,
     "kolonia wsi": 3902,
-    "leśniczówka": 1104,
+    "leśniczówka": 1105,
     "osada": 5287,
-    "osada kolonii": 5,
-    "osada leśna": 2013,
-    "osada leśna wsi": 389,
-    "osada osady": 14,
+    "osada kolonii": 6,
+    "osada leśna": 1971,
+    "osada leśna wsi": 419,
+    "osada osady": 18,
     "osada wsi": 684,
     "osiedle": 5,
     "osiedle wsi": 10,
@@ -80,12 +80,18 @@
     "schronisko turystyczne": 45,
     "village": 43638
   },
-  "index": "snapshots/2026-12-07-f8c641c47001/index.json.gz",
-  "records": "snapshots/2026-12-07-f8c641c47001/records.json.gz",
-  "index_bytes": 5206199,
-  "records_bytes": 15484075,
-  "previous_version": "2026-12-04-aa37ca5d17da",
+  "index": "snapshots/2026-12-08-12b1df5b9bb0/index.json.gz",
+  "records": "snapshots/2026-12-08-12b1df5b9bb0/records.json.gz",
+  "index_bytes": 5206085,
+  "records_bytes": 15484487,
+  "previous_version": "2026-12-07-f8c641c47001",
   "history": [
+    {
+      "version": "2026-12-08-12b1df5b9bb0",
+      "source_export": "2026-12-08",
+      "count": 124216,
+      "records": "snapshots/2026-12-08-12b1df5b9bb0/records.json.gz"
+    },
     {
       "version": "2026-12-07-f8c641c47001",
       "source_export": "2026-12-07",
@@ -259,12 +265,6 @@
       "source_export": "2026-10-22",
       "count": 124241,
       "records": "snapshots/2026-10-22-4332657f3264/records.json.gz"
-    },
-    {
-      "version": "2026-10-21-c02564e507ba",
-      "source_export": "2026-10-21",
-      "count": 124241,
-      "records": "snapshots/2026-10-21-c02564e507ba/records.json.gz"
     }
   ],
   "snapshot_limit": 30,
@@ -359,7 +359,7 @@
     },
     {
       "id": "all-localities",
-      "count": 124222,
+      "count": 124216,
       "fields": [
         "id",
         "name",
@@ -396,29 +396,29 @@
         {
           "format": "json",
           "path": "downloads/all-localities.json.gz",
-          "bytes": 161389222,
-          "transfer_bytes": 16010921,
+          "bytes": 161384065,
+          "transfer_bytes": 16011067,
           "compressed": true
         },
         {
           "format": "csv",
           "path": "downloads/all-localities.csv.gz",
-          "bytes": 113978723,
-          "transfer_bytes": 15402847,
+          "bytes": 113976146,
+          "transfer_bytes": 15403141,
           "compressed": true
         },
         {
           "format": "tsv",
           "path": "downloads/all-localities.tsv.gz",
-          "bytes": 113975773,
-          "transfer_bytes": 15399750,
+          "bytes": 113973196,
+          "transfer_bytes": 15400052,
           "compressed": true
         },
         {
           "format": "geojson",
           "path": "downloads/all-localities.geojson.gz",
-          "bytes": 176656575,
-          "transfer_bytes": 17812828,
+          "bytes": 176650758,
+          "transfer_bytes": 17812999,
           "compressed": true
         }
       ]
