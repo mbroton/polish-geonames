@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "version": "2026-12-14-5ee1ae9ca9f4",
-  "content_hash": "5ee1ae9ca9f4e46668299a55b0cc9c5d2a099669f747ff6674e228faabe8d42b",
-  "source_export": "2026-12-14",
-  "upstream_export": "2026-12-14",
-  "last_checked": "2026-12-14T23:16:28+00:00",
+  "version": "2026-12-15-d93fbe173da1",
+  "content_hash": "d93fbe173da185909c34d1c240737aae4955697c952f6b860925d20664afa78f",
+  "source_export": "2026-12-15",
+  "upstream_export": "2026-12-15",
+  "last_checked": "2026-12-16T01:30:17+00:00",
   "source_url": "https://opendata.geoportal.gov.pl/prng/PRNG_MIEJSCOWOSCI_GML.zip",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "Data: GUGiK, Państwowy Rejestr Nazw Geograficznych (PRNG), CC BY 4.0. Converted by Polish geonames.",
@@ -80,12 +80,18 @@
     "schronisko turystyczne": 45,
     "village": 43638
   },
-  "index": "snapshots/2026-12-14-5ee1ae9ca9f4/index.json.gz",
-  "records": "snapshots/2026-12-14-5ee1ae9ca9f4/records.json.gz",
-  "index_bytes": 5205704,
-  "records_bytes": 15484548,
-  "previous_version": "2026-12-11-28c4879aa8c4",
+  "index": "snapshots/2026-12-15-d93fbe173da1/index.json.gz",
+  "records": "snapshots/2026-12-15-d93fbe173da1/records.json.gz",
+  "index_bytes": 5205693,
+  "records_bytes": 15484593,
+  "previous_version": "2026-12-14-5ee1ae9ca9f4",
   "history": [
+    {
+      "version": "2026-12-15-d93fbe173da1",
+      "source_export": "2026-12-15",
+      "count": 124202,
+      "records": "snapshots/2026-12-15-d93fbe173da1/records.json.gz"
+    },
     {
       "version": "2026-12-14-5ee1ae9ca9f4",
       "source_export": "2026-12-14",
@@ -259,12 +265,6 @@
       "source_export": "2026-10-29",
       "count": 124238,
       "records": "snapshots/2026-10-29-8d2f2c197a45/records.json.gz"
-    },
-    {
-      "version": "2026-10-28-78b71bfdae27",
-      "source_export": "2026-10-28",
-      "count": 124238,
-      "records": "snapshots/2026-10-28-78b71bfdae27/records.json.gz"
     }
   ],
   "snapshot_limit": 30,
@@ -396,29 +396,29 @@
         {
           "format": "json",
           "path": "downloads/all-localities.json.gz",
-          "bytes": 161370991,
-          "transfer_bytes": 16010973,
+          "bytes": 161371108,
+          "transfer_bytes": 16011012,
           "compressed": true
         },
         {
           "format": "csv",
           "path": "downloads/all-localities.csv.gz",
-          "bytes": 113968976,
-          "transfer_bytes": 15402995,
+          "bytes": 113969095,
+          "transfer_bytes": 15403027,
           "compressed": true
         },
         {
           "format": "tsv",
           "path": "downloads/all-localities.tsv.gz",
-          "bytes": 113966026,
-          "transfer_bytes": 15399928,
+          "bytes": 113966145,
+          "transfer_bytes": 15399979,
           "compressed": true
         },
         {
           "format": "geojson",
           "path": "downloads/all-localities.geojson.gz",
-          "bytes": 176636037,
-          "transfer_bytes": 17812648,
+          "bytes": 176636154,
+          "transfer_bytes": 17812702,
           "compressed": true
         }
       ]
